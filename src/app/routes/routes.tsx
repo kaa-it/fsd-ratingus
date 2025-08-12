@@ -1,13 +1,15 @@
 import { createBrowserRouter } from "react-router";
-import { CategoryPage } from "../../pages";
+import { CategoryPage, MainPage } from "../../pages";
+import { Layout } from "../layouts/Layout";
 
 export const router = createBrowserRouter([
     {
         path: '/',
+		Component: Layout,
         children: [
             {
                 index: true,
-                element: <a>Main</a>
+                Component: MainPage
             },
             {
                 path: 'community',
