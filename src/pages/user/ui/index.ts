@@ -1,0 +1,1 @@
+export { ProfilePage as UserPage } from './ProfilePage/ProfilePage';
